@@ -52,7 +52,7 @@
     <td>
       <p><a href="https://github.com/Ja4-4/Ja4Scanner"><img src="https://img.shields.io/badge/Ja4Scanner-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Ja4Scanner" /></a> CVSS v3.1 calculator and bug bounty report generator, because reports don't write themselves.</p>
       <p><a href="https://github.com/Ja4-4/ASTRA"><img src="https://img.shields.io/badge/ASTRA-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="ASTRA" /></a> Compares every astronaut health reading with the crew member's own Earth baseline.</p>
-      <p><a href="https://github.com/Ja4-4/muyassir-app"><img src="https://img.shields.io/badge/muyassir-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="muyassir-app" /></a> مُيسر, an AI assistant for Islamic finance.</p>
+      <p><a href="https://github.com/Ja4-4/muyassir-app"><img src="https://img.shields.io/badge/muyassir-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="muyassir-app" /></a> An AI assistant for Islamic finance (مُيسر).</p>
       <p><a href="https://github.com/Ja4-4/Red-Team-Tools"><img src="https://img.shields.io/badge/Red--Team--Tools-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Red-Team-Tools" /></a> 250+ red team tools, sorted so you don't have to.</p>
     </td>
   </tr>

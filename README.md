@@ -1,96 +1,58 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Ja4_" width="100%" />
-</p>
+![JA4_ • Ayman Almutairi. An armored Linux penguin takes off beside a robotic welding arm.](./assets/after-hours/workshop.svg)
 
-<p align="center">
-  <a href="https://github.com/Ja4-4?tab=followers"><img src="https://img.shields.io/github/followers/Ja4-4?style=for-the-badge&logo=github&label=Followers&color=B33A2E&labelColor=0d1117" alt="Followers" /></a>
-  <a href="https://github.com/Ja4-4?tab=repositories"><img src="https://img.shields.io/github/stars/Ja4-4?style=for-the-badge&logo=github&label=Stars&color=B33A2E&labelColor=0d1117&affiliations=OWNER" alt="Stars" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Ja4-4&style=for-the-badge&color=B33A2E&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+![Hey, I’m Ayman.](./assets/after-hours/heading0.svg)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=CD372C&center=true&vCenter=true&width=600&lines=Breaking+things+so+they+can+be+fixed.;Bug+bounty+%C2%B7+CTF+%C2%B7+Digital+forensics;Founder+of+Hunt+the+Flag" alt="Typing intro" />
-</p>
+<a href="https://in.pinterest.com/pin/captain-america-shield-with-star-in-red-white-and-blue--106116134941982842/"><img align="right" width="17%" src="./assets/after-hours/shield.png" alt="Captain America’s shield · image source on Pinterest"></a>
+I’m a full-stack developer from Madinah, Saudi Arabia. I built **[Hunt the Flag](https://hunttheflag.com)** so people can learn cybersecurity in Arabic by solving capture-the-flag challenges.
 
-<h2 align="center">Know About Me</h2>
+I also read comics and write stories. My favorite part of a comic is the workbench scene. This time I let [a little Linux penguin](./assets/after-hours/pilot.cjs) try on the armor.
 
-<table>
-  <tr>
-    <td width="30%" align="center">
-      <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Detective/Default/3D/detective_3d_default.png" width="150" alt="Detective" />
-    </td>
-    <td>
-      <h3>Hey there! I'm Ayman</h3>
-      <p>Security researcher from Madinah, Saudi Arabia. Most nights I'm reading other people's code, looking for the one input they forgot to check.</p>
-      <p>I hunt bugs on web apps, play CTFs, and write Python and C++ tools so I never have to do the boring part twice. When I'm not breaking things, I'm teaching others how to break them (legally) on <a href="https://hunttheflag.com"><b>Hunt the Flag</b></a>.</p>
-    </td>
-  </tr>
-</table>
+[LinkedIn](https://www.linkedin.com/in/ayman-almutairi-450bb5405/) · [X / @ja4_44](https://x.com/ja4_44) · [All repositories](https://github.com/Ja4-4?tab=repositories)
 
-<h2 align="center">Highlights</h2>
+![Three projects, three panels](./assets/after-hours/heading1.svg)
 
-<table>
-  <tr>
-    <td>
-      <p>🥉 <b>3rd place, SAIF 2026</b> (Riyadh): research in digital forensics</p>
-      <p>🚀 <b>NASA Space Apps Challenge 2026</b>: <a href="https://github.com/Ja4-4/ASTRA">ASTRA</a>, an astronaut health companion with team FALAK</p>
-      <p>🚩 <b><a href="https://hunttheflag.com">Hunt the Flag</a></b>: an Arabic platform for learning cybersecurity through hands-on CTF labs, live now</p>
-    </td>
-    <td width="28%" align="center">
-      <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Trophy/3D/trophy_3d.png" width="130" alt="Trophy" />
-    </td>
-  </tr>
-</table>
+![A satellite above Earth, an Arch Linux desktop and a report under a magnifying glass.](./assets/after-hours/panels.svg)
 
-<h2 align="center">Top Projects</h2>
+**[ASTRA](https://github.com/Ja4-4/ASTRA)** · TypeScript  
+What’s normal for this astronaut back on Earth? That’s the baseline we used to put each health reading in context. I built ASTRA with Team FALAK for NASA Space Apps 2026.
 
-<table>
-  <tr>
-    <td width="28%" align="center">
-      <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fire/3D/fire_3d.png" width="130" alt="Fire" />
-    </td>
-    <td>
-      <p><a href="https://github.com/Ja4-4/Ja4Scanner"><img src="https://img.shields.io/badge/Ja4Scanner-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Ja4Scanner" /></a> CVSS v3.1 calculator and bug bounty report generator, because reports don't write themselves.</p>
-      <p><a href="https://github.com/Ja4-4/ASTRA"><img src="https://img.shields.io/badge/ASTRA-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="ASTRA" /></a> Compares every astronaut health reading with the crew member's own Earth baseline.</p>
-      <p><a href="https://github.com/Ja4-4/muyassir-app"><img src="https://img.shields.io/badge/muyassir-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="muyassir-app" /></a> An AI assistant for Islamic finance (مُيسر).</p>
-      <p><a href="https://github.com/Ja4-4/Red-Team-Tools"><img src="https://img.shields.io/badge/Red--Team--Tools-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Red-Team-Tools" /></a> 250+ red team tools, sorted so you don't have to.</p>
-    </td>
-  </tr>
-</table>
+**[arch-rice](https://github.com/Ja4-4/arch-rice)** · Shell  
+My Arch Linux dual-boot guide and Hyprland setup. There are four switchable themes. If you’ve seen my avatar, you can probably guess why JARVIS made the cut.
 
-<h2 align="center">Connect</h2>
+**[Ja4Scanner](https://github.com/Ja4-4/Ja4Scanner)** · Python  
+A command-line tool that calculates a CVSS v3.1 severity score and carries it straight into a Markdown report.
 
-<p align="center">
-  <a href="https://hunttheflag.com"><img src="assets/htf-badge.svg" height="28" alt="Hunt the Flag" /></a>
-  <a href="https://x.com/ja4_44"><img src="https://img.shields.io/badge/X-@ja4__44-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://discord.gg/cysec"><img src="https://img.shields.io/badge/Discord-cysec-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://instagram.com/ds4f_"><img src="https://img.shields.io/badge/Instagram-@ds4f__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-</p>
+My digital forensics research earned a **bronze medal at SAIF 2026**.
 
-> [!CAUTION]
-> Every flag starts as a bug someone shipped on a Friday.
->
-> Everything I share here is for learning and authorized testing only.
+![Languages & tools](./assets/after-hours/heading2.svg)
 
-<h2 align="center">Tech Stack</h2>
+![Five mechanical keys labeled Python, C++, TS for TypeScript, Shell and HTML.](./assets/after-hours/keycaps.svg)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,ts,js,html,css,linux,arch,bash,git,github,vscode&perline=7&theme=dark" alt="Tech stack" />
-</p>
+I use **Python** for command-line tools, **C++** for programming challenges and **TypeScript** for apps like ASTRA and [Muyassir](https://github.com/Ja4-4/muyassir-app), an Arabic assistant for Islamic finance.
 
-<h2 align="center">GitHub Activity</h2>
+I use **Shell** to customize my Linux desktop and **HTML** for the web. The [pixel art](./assets/after-hours/studio.cjs) runs on a **192-pixel grid**.
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ja4-4&theme=github_dark" width="100%" alt="Profile details" />
-</p>
+**On my desk** · Git, Arch Linux, Hyprland, Blender and Roblox Studio.
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ja4-4&theme=github_dark" height="170" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ja4-4&theme=github_dark" height="170" alt="Most commit language" />
-</p>
+![From the sketchbook](./assets/after-hours/heading3.svg)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ja4-4&background=0D1117&stroke=30363D&ring=CD372C&fire=CD372C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=CD372C&sideLabels=AAAAAA&dates=777777&hide_border=true" alt="Streak" />
-</p>
+![Exploded drawing of the welding arm’s joint and a front view of the bolt circle.](./assets/after-hours/joint.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:B33A2E&height=120&section=footer" width="100%" alt="Footer" />
+Look at the round joint on the welding arm in the first panel. Its twelve bolts are one drawing repeated at **30°** intervals. The sketch above takes the joint apart.
+
+[Read the drawing code](./assets/after-hours/sketch.py) · [Open the full-size sketch](./assets/after-hours/joint.svg)
+
+The hardware question I keep coming back to is how an AI chip spends its energy. How much goes into the math, and how much goes into moving data?
+
+![One last flag](./assets/after-hours/heading4.svg)
+
+I hid a flag in one of the drawings. You can find it right here on GitHub.
+
+<details>
+<summary>Give me a hint</summary>
+
+Wait until the lights go out. Open the [artwork folder](./assets/after-hours), find the closing panel and read the raw SVG. Look for a comment.
+
+</details>
+
+![The workshop at dusk. A helmet, a coffee mug and a stack of comics overlook a skyline inspired by Madinah.](./assets/after-hours/last-light.svg)
